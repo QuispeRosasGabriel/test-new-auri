@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AURIA JP Constructora - Desarrolladora de proyectos inmobiliarios de lujo en Lima. Departamentos modernos con acabados de primera, financiamiento directo y arquitectura contemporánea.">
+    <meta name="keywords" content="constructora Lima, departamentos lujo Lima, inmobiliaria Surquillo, Fisher One, Magnolias 205, financiamiento directo, arquitectura contemporánea">
+    <meta name="author" content="AURIA JP Constructora">
+    <meta property="og:title" content="AURIA Constructora - Proyectos Inmobiliarios de Lujo">
+    <meta property="og:description" content="Descubre Fisher One y nuestros proyectos con acabados A1, arquitectura contemporánea y financiamiento flexible.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://auriaconstructora.com/">
+    <title>AURIA Constructora | Desarrollos Inmobiliarios de Lujo en Lima</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="effects.css">
+</head>
+<body>
+
+<!-- SCROLL PROGRESS BAR -->
+<div class="scroll-progress"></div>
+
+<!-- HEADER / NAVIGATION -->
+<header class="header" id="header">
+    <nav class="nav container">
+        <a href="#" class="nav-logo">AURIA<span class="logo-accent">.</span></a>
+
+        <div class="nav-menu" id="navMenu">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li class="nav-item"><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li class="nav-item"><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li class="nav-item"><a href="#financiamiento" class="nav-link">Financiamiento</a></li>
+                <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <a href="#contacto" class="btn btn-primary nav-cta">Hablemos</a>
+        </div>
+
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="inicio">
+    <!-- Particles Canvas -->
+    <canvas class="hero-particles" id="particlesCanvas"></canvas>
+
+    <div class="hero-slider">
+        <div class="hero-slide active">
+            <div class="hero-bg" style="background-image: url('https://auriaconstructora.com/wp-content/uploads/2025/09/fisher-one-3-scaled-e1758844187892.jpg')"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <span class="hero-label fade-in">Auria Constructora Presenta</span>
+                <h1 class="hero-title fade-in-up">Fisher One<span class="title-dot">.</span></h1>
+                <p class="hero-subtitle fade-in-up">Tu espacio de independencia con arquitectura contemporánea y acabados de lujo</p>
+                <div class="hero-actions fade-in-up">
+                    <a href="#proyectos" class="btn btn-primary btn-lg">Ver Proyectos</a>
+                    <a href="#contacto" class="btn btn-outline btn-lg">Agenda tu Visita</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-slide">
+            <div class="hero-bg" style="background-image: url('https://auriaconstructora.com/wp-content/uploads/2025/08/Casuarianas.jpg')"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <span class="hero-label fade-in">Diseño Inteligente</span>
+                <h1 class="hero-title fade-in-up">Magnolias 205<span class="title-dot">.</span></h1>
+                <p class="hero-subtitle fade-in-up">Espacios pensados para tu estilo de vida moderno</p>
+                <div class="hero-actions fade-in-up">
+                    <a href="#proyectos" class="btn btn-primary btn-lg">Descubre Más</a>
+                    <a href="#contacto" class="btn btn-outline btn-lg">Cotiza Ahora</a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-slide">
+            <div class="hero-bg" style="background-image: url('https://auriaconstructora.com/wp-content/uploads/2025/09/paderesky-e1758860987177-767x1024.jpg')"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <span class="hero-label fade-in">Financiamiento Flexible</span>
+                <h1 class="hero-title fade-in-up">Tu Hogar<span class="title-dot">.</span> Tu Forma<span class="title-dot">.</span></h1>
+                <p class="hero-subtitle fade-in-up">Financiamiento directo con cuotas adaptadas a ti</p>
+                <div class="hero-actions fade-in-up">
+                    <a href="#financiamiento" class="btn btn-primary btn-lg">Ver Opciones</a>
+                    <a href="#contacto" class="btn btn-outline btn-lg">Consulta Aquí</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="hero-controls">
+        <button class="hero-arrow hero-prev" aria-label="Anterior">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="hero-indicators">
+            <button class="hero-indicator active" data-slide="0"></button>
+            <button class="hero-indicator" data-slide="1"></button>
+            <button class="hero-indicator" data-slide="2"></button>
+        </div>
+        <button class="hero-arrow hero-next" aria-label="Siguiente">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+        <span>Descubre</span>
+        <div class="scroll-line"></div>
+    </div>
+</section>
+
+<!-- NOSOTROS / ABOUT -->
+<section class="about" id="nosotros">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-content reveal-left">
+                <span class="section-label">Sobre Nosotros</span>
+                <h2 class="section-title">Construimos espacios que inspiran <span class="text-accent">independencia</span></h2>
+                <p class="about-text">
+                    En <strong>AURIA JP Constructora</strong>, desarrollamos proyectos inmobiliarios pensados para jóvenes profesionales que buscan su primer hogar propio. Con más de una década de experiencia, combinamos diseño contemporáneo, acabados de primera calidad y ubicaciones estratégicas.
+                </p>
+                <p class="about-text">
+                    Cada proyecto refleja nuestro compromiso con la innovación arquitectónica, la sostenibilidad y la creación de comunidades donde nuestros clientes pueden crecer y prosperar.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Años de Experiencia</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Familias Felices</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">8</span>
+                        <span class="stat-label">Proyectos Entregados</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image reveal-right">
+                <img src="https://auriaconstructora.com/wp-content/uploads/2025/09/fisher-one-3-scaled-e1758844187892.jpg" alt="Edificio Auria">
+                <div class="about-badge">
+                    <span class="badge-icon">⭐</span>
+                    <span class="badge-text">Calidad<br>Garantizada</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="services" id="servicios">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Nuestros Servicios</span>
+            <h2 class="section-title">Lo que nos hace <span class="text-accent">diferentes</span></h2>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card reveal-fade">
+                <div class="service-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                </div>
+                <h3 class="service-title">Arquitectura Contemporánea</h3>
+                <p class="service-desc">Diseños de vanguardia que maximizan espacios y luz natural, pensados para el estilo de vida moderno.</p>
+            </div>
+
+            <div class="service-card reveal-fade">
+                <div class="service-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                </div>
+                <h3 class="service-title">Venta de Lotes y Terrenos</h3>
+                <p class="service-desc">Ofrecemos terrenos en ubicaciones estratégicas para inversión o construcción de tu proyecto personalizado.</p>
+            </div>
+
+            <div class="service-card reveal-fade">
+                <div class="service-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                </div>
+                <h3 class="service-title">Estructuras Seguras</h3>
+                <p class="service-desc">Construcciones bajo normas actualizadas con la más alta tecnología antisísmica y certificaciones vigentes.</p>
+            </div>
+
+            <div class="service-card reveal-fade">
+                <div class="service-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M12 6v6l4 2"></path>
+                    </svg>
+                </div>
+                <h3 class="service-title">Entrega a Tiempo</h3>
+                <p class="service-desc">Compromiso con plazos de construcción y cronogramas transparentes para que planifiques tu mudanza.</p>
+            </div>
+
+            <div class="service-card reveal-fade">
+                <div class="service-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                </div>
+                <h3 class="service-title">Financiamiento Directo</h3>
+                <p class="service-desc">Opciones flexibles de pago sin intermediarios bancarios, con cuotas personalizadas a tu presupuesto.</p>
+            </div>
+
+            <div class="service-card reveal-fade">
+                <div class="service-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="9" cy="7" r="4"></circle>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                </div>
+                <h3 class="service-title">Asesoría Personalizada</h3>
+                <p class="service-desc">Acompañamiento completo desde la elección del departamento hasta la firma de escrituras.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="projects" id="proyectos">
+    <div class="container-fluid">
+        <div class="section-header container">
+            <span class="section-label">Nuestros Proyectos</span>
+            <h2 class="section-title">Espacios diseñados para <span class="text-accent">vivir mejor</span></h2>
+        </div>
+
+        <div class="projects-slider">
+            <div class="project-slide">
+                <div class="project-image">
+                    <img src="https://auriaconstructora.com/wp-content/uploads/2025/09/fisher-one-3-scaled-e1758844187892.jpg" alt="Fisher One">
+                    <div class="project-overlay">
+                        <div class="project-badge">En Construcción</div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-name">Fisher One</h3>
+                    <p class="project-location">Calle Fisher 163, Surquillo</p>
+                    <p class="project-desc">Edificio de 9 pisos con departamentos semi-lujosos de diseño inteligente. Áreas comunes, estacionamientos y azotea con parrilla.</p>
+                    <ul class="project-features">
+                        <li><strong>Desde:</strong> 1 y 2 dormitorios</li>
+                        <li><strong>Área:</strong> 42m² - 68m²</li>
+                        <li><strong>Entrega:</strong> Diciembre 2026</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-primary">Más Información</a>
+                </div>
+            </div>
+
+            <div class="project-slide">
+                <div class="project-image">
+                    <img src="https://auriaconstructora.com/wp-content/uploads/2025/08/Casuarianas.jpg" alt="Magnolias 205">
+                    <div class="project-overlay">
+                        <div class="project-badge project-badge-sold">Vendido</div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-name">Magnolias 205</h3>
+                    <p class="project-location">Jr. Las Magnolias 205, Surquillo</p>
+                    <p class="project-desc">Proyecto familiar con amplios espacios, ventilación cruzada y acabados premium en zona residencial consolidada.</p>
+                    <ul class="project-features">
+                        <li><strong>Desde:</strong> 2 y 3 dormitorios</li>
+                        <li><strong>Área:</strong> 65m² - 95m²</li>
+                        <li><strong>Estado:</strong> Entregado</li>
+                    </ul>
+                    <a href="#proyectos" class="btn btn-outline">Ver Galería</a>
+                </div>
+            </div>
+
+            <div class="project-slide">
+                <div class="project-image">
+                    <img src="https://auriaconstructora.com/wp-content/uploads/2025/09/paderesky-e1758860987177-767x1024.jpg" alt="Padereswki">
+                    <div class="project-overlay">
+                        <div class="project-badge">Preventa</div>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-name">Casuarinas Residencial</h3>
+                    <p class="project-location">Av. Las Casuarinas, Surco</p>
+                    <p class="project-desc">Exclusivo desarrollo con amenidades de club: piscina, gym, sala de reuniones y áreas verdes privadas.</p>
+                    <ul class="project-features">
+                        <li><strong>Desde:</strong> 2 y 3 dormitorios + estudio</li>
+                        <li><strong>Área:</strong> 78m² - 120m²</li>
+                        <li><strong>Entrega:</strong> Junio 2027</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-primary">Reserva tu Depa</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Slider Controls -->
+        <div class="project-controls container">
+            <button class="project-arrow project-prev">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="project-dots">
+                <span class="project-dot active"></span>
+                <span class="project-dot"></span>
+                <span class="project-dot"></span>
+            </div>
+            <button class="project-arrow project-next">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- FINANCIAMIENTO -->
+<section class="financing" id="financiamiento">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Opciones de Pago</span>
+            <h2 class="section-title">Financiamiento <span class="text-accent">hecho para ti</span></h2>
+            <p class="section-subtitle">Sin bancos. Sin complicaciones. Cuotas flexibles adaptadas a tu economía.</p>
+        </div>
+
+        <div class="financing-grid">
+            <div class="financing-card reveal-fade">
+                <div class="financing-icon">💰</div>
+                <h3 class="financing-title">Crédito Directo</h3>
+                <p class="financing-desc">Financiamiento directo con AURIA JP Constructora. Sin intermediarios bancarios, cuotas flexibles adaptadas a tu presupuesto.</p>
+                <ul class="financing-list">
+                    <li>Sin evaluación crediticia compleja</li>
+                    <li>Cuota inicial desde 10%</li>
+                    <li>Cuotas mensuales fijas y flexibles</li>
+                    <li>Posibilidad de adelantar cuotas sin penalidad</li>
+                    <li>Proceso rápido y sencillo</li>
+                </ul>
+            </div>
+
+            <div class="financing-card reveal-fade">
+                <div class="financing-icon">🏦</div>
+                <h3 class="financing-title">Crédito Hipotecario</h3>
+                <p class="financing-desc">Te asesoramos con las mejores entidades financieras para conseguir la tasa más conveniente para tu crédito hipotecario.</p>
+                <ul class="financing-list">
+                    <li>Convenios con bancos principales</li>
+                    <li>Tasas preferenciales negociadas</li>
+                    <li>Apoyo completo en trámites y documentación</li>
+                    <li>Plazo de hasta 20 años</li>
+                    <li>Asesoría personalizada gratuita</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="financing-cta">
+            <h3>¿Necesitas una cotización personalizada?</h3>
+            <p>Nuestros asesores calcularán el plan de pago perfecto para tu presupuesto</p>
+            <a href="#contacto" class="btn btn-primary btn-lg">Solicita tu Cotización Gratis</a>
+        </div>
+    </div>
+</section>
+
+<!-- GALERÍA -->
+<section class="gallery">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Galería</span>
+            <h2 class="section-title">Conoce nuestros <span class="text-accent">espacios</span></h2>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="gallery-item reveal-fade">
+            <img src="https://auriaconstructora.com/wp-content/uploads/2025/09/fisher-one-3-scaled-e1758844187892.jpg" alt="Interior moderno">
+            <div class="gallery-overlay">
+                <span class="gallery-label">Sala de Estar</span>
+            </div>
+        </div>
+        <div class="gallery-item reveal-fade">
+            <img src="https://auriaconstructora.com/wp-content/uploads/2025/08/Casuarianas.jpg" alt="Cocina moderna">
+            <div class="gallery-overlay">
+                <span class="gallery-label">Cocina Premium</span>
+            </div>
+        </div>
+        <div class="gallery-item reveal-fade">
+            <img src="https://auriaconstructora.com/wp-content/uploads/2025/09/paderesky-e1758860987177-767x1024.jpg" alt="Dormitorio">
+            <div class="gallery-overlay">
+                <span class="gallery-label">Dormitorio Principal</span>
+            </div>
+        </div>
+        <div class="gallery-item reveal-fade">
+            <img src="https://auriaconstructora.com/wp-content/uploads/2025/09/fisher-one-3-scaled-e1758844187892.jpg" alt="Baño moderno">
+            <div class="gallery-overlay">
+                <span class="gallery-label">Baño Completo</span>
+            </div>
+        </div>
+        <div class="gallery-item reveal-fade">
+            <img src="https://auriaconstructora.com/wp-content/uploads/2025/08/Casuarianas.jpg" alt="Vista exterior">
+            <div class="gallery-overlay">
+                <span class="gallery-label">Fachada</span>
+            </div>
+        </div>
+        <div class="gallery-item reveal-fade">
+            <img src="https://auriaconstructora.com/wp-content/uploads/2025/09/paderesky-e1758860987177-767x1024.jpg" alt="Áreas comunes">
+            <div class="gallery-overlay">
+                <span class="gallery-label">Áreas Comunes</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-label">Testimonios</span>
+            <h2 class="section-title">Lo que dicen nuestros <span class="text-accent">clientes</span></h2>
+        </div>
+
+        <div class="testimonials-slider">
+            <div class="testimonial-slide active">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Excelente atención desde el primer contacto. Nos ayudaron con todo el proceso de financiamiento y cumplieron con la fecha de entrega. Nuestro departamento es hermoso y la calidad de los acabados es superior a lo que esperábamos."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">MG</div>
+                    <div class="author-info">
+                        <span class="author-name">María González</span>
+                        <span class="author-project">Fisher One - Depto 502</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"La mejor inversión que he hecho. El equipo de Auria es super profesional y transparente. Me encanta la ubicación de Magnolias 205 y el diseño del departamento aprovecha cada metro cuadrado. Totalmente recomendado."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">CR</div>
+                    <div class="author-info">
+                        <span class="author-name">Carlos Rodríguez</span>
+                        <span class="author-project">Magnolias 205 - Depto 301</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <div class="testimonial-stars">★★★★★</div>
+                <p class="testimonial-text">"Conseguí el financiamiento directo que necesitaba sin complicaciones bancarias. Las cuotas son manejables y el proceso fue rápido. Ya estoy viviendo en mi depa nuevo y no podría estar más feliz."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">AS</div>
+                    <div class="author-info">
+                        <span class="author-name">Ana Sánchez</span>
+                        <span class="author-project">Fisher One - Depto 204</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonial-nav">
+            <button class="testimonial-dot active" data-index="0"></button>
+            <button class="testimonial-dot" data-index="1"></button>
+            <button class="testimonial-dot" data-index="2"></button>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contact" id="contacto">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info reveal-left">
+                <span class="section-label">Contáctanos</span>
+                <h2 class="section-title">Agenda tu visita <span class="text-accent">hoy mismo</span></h2>
+                <p class="contact-text">Nuestro equipo está listo para mostrarte los departamentos, resolver todas tus dudas y ayudarte a dar el primer paso hacia tu nuevo hogar.</p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="contact-label">Oficina de Ventas</span>
+                            <span class="contact-value">Calle Fisher 163, Surquillo<br>Lima, Perú</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="contact-label">WhatsApp / Teléfono</span>
+                            <span class="contact-value">+51 987 654 321<br>+51 01 234 5678</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">ventas@auriaconstructora.com<br>info@auriaconstructora.com</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="contact-label">Horario de Atención</span>
+                            <span class="contact-value">Lun - Vie: 9:00am - 7:00pm<br>Sábados: 9:00am - 2:00pm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrap reveal-right">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Nombre Completo</label>
+                        <input type="text" id="name" class="form-input" placeholder="Juan Pérez" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" class="form-input" placeholder="juan@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Teléfono</label>
+                            <input type="tel" id="phone" class="form-input" placeholder="987 654 321" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="project" class="form-label">Proyecto de Interés</label>
+                        <select id="project" class="form-input form-select">
+                            <option value="">Selecciona un proyecto...</option>
+                            <option value="fisher">Fisher One</option>
+                            <option value="magnolias">Magnolias 205</option>
+                            <option value="casuarinas">Casuarinas Residencial</option>
+                            <option value="otros">Otro / Información General</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Mensaje</label>
+                        <textarea id="message" class="form-input form-textarea" rows="4" placeholder="Cuéntanos qué tipo de departamento buscas, tu presupuesto aproximado, etc."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <span>Enviar Consulta</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col footer-brand">
+                <a href="#" class="footer-logo">AURIA<span class="logo-accent">.</span></a>
+                <p class="footer-desc">Construyendo espacios que inspiran independencia y calidad de vida desde 2012.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#fff"></polygon></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Proyectos</h4>
+                <ul class="footer-links">
+                    <li><a href="#proyectos">Fisher One</a></li>
+                    <li><a href="#proyectos">Magnolias 205</a></li>
+                    <li><a href="#proyectos">Casuarinas Residencial</a></li>
+                    <li><a href="#proyectos">Proyectos Entregados</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Servicios</h4>
+                <ul class="footer-links">
+                    <li><a href="#servicios">Venta de Terrenos</a></li>
+                    <li><a href="#financiamiento">Financiamiento Directo</a></li>
+                    <li><a href="#financiamiento">Separación de Lote</a></li>
+                    <li><a href="#servicios">Asesoría Personalizada</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Empresa</h4>
+                <ul class="footer-links">
+                    <li><a href="#nosotros">Sobre Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#">Trabaja con Nosotros</a></li>
+                    <li><a href="#">Libro de Reclamaciones</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 AURIA JP Constructora. Todos los derechos reservados.</p>
+            <div class="footer-legal">
+                <a href="#">Términos y Condiciones</a>
+                <span class="separator">|</span>
+                <a href="#">Política de Privacidad</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- WhatsApp Float Button -->
+<a href="https://wa.me/51987654321?text=Hola!%20Me%20interesa%20conocer%20más%20sobre%20los%20proyectos%20de%20Auria" class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+</a>
+
+<!-- Back to Top Button -->
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 15l-6-6-6 6"/>
+    </svg>
+</button>
+
+<script src="script.js"></script>
+<script src="effects.js"></script>
+</body>
+</html>

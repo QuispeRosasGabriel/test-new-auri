@@ -1,0 +1,709 @@
+/* ========================================
+   AURIA CONSTRUCTORA - PREMIUM EFFECTS
+   Luxury construction visual effects
+======================================== */
+
+/* ===== HERO PARTICLES & GRID ===== */
+.hero-particles {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Building Grid Pattern Overlay */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 48px,
+            rgba(217, 180, 89, 0.05) 48px,
+            rgba(217, 180, 89, 0.05) 50px
+        ),
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 48px,
+            rgba(217, 180, 89, 0.05) 48px,
+            rgba(217, 180, 89, 0.05) 50px
+        );
+    z-index: 1;
+    opacity: 0;
+    animation: gridFadeIn 2s ease forwards 0.5s;
+}
+
+@keyframes gridFadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* ===== BRICK PATTERN EFFECTS ===== */
+.about::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -50px;
+    width: 500px;
+    height: 500px;
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 30px,
+            rgba(217, 180, 89, 0.08) 30px,
+            rgba(217, 180, 89, 0.08) 32px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 60px,
+            rgba(217, 180, 89, 0.08) 60px,
+            rgba(217, 180, 89, 0.08) 62px
+        );
+    opacity: 0;
+    transform: rotate(-15deg) translateX(100px);
+    animation: brickSlideIn 1.5s ease forwards 0.3s;
+    z-index: 0;
+}
+
+@keyframes brickSlideIn {
+    to {
+        opacity: 1;
+        transform: rotate(-15deg) translateX(0);
+    }
+}
+
+/* Luxury Border Pulse on About Image */
+.about-image::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    background: linear-gradient(
+        45deg,
+        var(--primary),
+        #c19d42,
+        var(--primary),
+        #c19d42,
+        var(--primary)
+    );
+    background-size: 400% 400%;
+    border-radius: 10px;
+    z-index: -1;
+    opacity: 0;
+    animation: borderGradient 4s ease infinite, borderPulse 3s ease-in-out infinite;
+}
+
+@keyframes borderGradient {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+@keyframes borderPulse {
+    0%, 100% {
+        opacity: 0;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.8;
+        transform: scale(1.02);
+    }
+}
+
+/* ===== SERVICE CARD BLUEPRINT EFFECT ===== */
+.service-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        linear-gradient(90deg, transparent 49%, rgba(217, 180, 89, 0.15) 49%, rgba(217, 180, 89, 0.15) 51%, transparent 51%),
+        linear-gradient(0deg, transparent 49%, rgba(217, 180, 89, 0.15) 49%, rgba(217, 180, 89, 0.15) 51%, transparent 51%);
+    background-size: 40px 40px;
+    opacity: 0;
+    transition: all 0.4s ease;
+    pointer-events: none;
+}
+
+.service-card:hover::before {
+    opacity: 1;
+    background-size: 50px 50px;
+}
+
+/* Floating Icon Animation */
+.service-icon {
+    animation: iconFloat 3s ease-in-out infinite;
+    box-shadow: 0 8px 25px rgba(217, 180, 89, 0.4);
+}
+
+@keyframes iconFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    25% {
+        transform: translateY(-8px) rotate(2deg);
+    }
+    75% {
+        transform: translateY(-4px) rotate(-2deg);
+    }
+}
+
+.service-card:hover .service-icon {
+    animation: iconBounce 0.6s ease;
+}
+
+@keyframes iconBounce {
+    0%, 100% {
+        transform: rotate(0deg) scale(1);
+    }
+    25% {
+        transform: rotate(-10deg) scale(1.1);
+    }
+    50% {
+        transform: rotate(10deg) scale(1.15);
+    }
+    75% {
+        transform: rotate(-5deg) scale(1.1);
+    }
+}
+
+/* ===== PROJECTS CONSTRUCTION GRID ===== */
+.projects::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(to top, rgba(12, 28, 45, 0.9) 0%, transparent 100%);
+    z-index: 0;
+}
+
+.projects::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 100px,
+            rgba(217, 180, 89, 0.05) 100px,
+            rgba(217, 180, 89, 0.05) 101px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 100px,
+            rgba(217, 180, 89, 0.05) 100px,
+            rgba(217, 180, 89, 0.05) 101px
+        );
+    opacity: 0.6;
+    z-index: 0;
+    animation: gridPulse 4s ease-in-out infinite;
+}
+
+@keyframes gridPulse {
+    0%, 100% {
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 0.3;
+    }
+}
+
+/* Luxury Shimmer on Project Images */
+.project-image::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -60%;
+    width: 220%;
+    height: 220%;
+    background: linear-gradient(
+        60deg,
+        transparent 30%,
+        rgba(217, 180, 89, 0.5) 50%,
+        transparent 70%
+    );
+    transform: translateX(-100%) rotate(30deg);
+    transition: transform 1s ease;
+}
+
+.project-slide:hover .project-image::after {
+    transform: translateX(100%) rotate(30deg);
+}
+
+/* ===== FINANCING CARD MARBLE EFFECT ===== */
+.financing-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.financing-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background:
+        radial-gradient(circle at 20% 50%, rgba(217, 180, 89, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(217, 180, 89, 0.08) 0%, transparent 50%),
+        radial-gradient(circle at 40% 20%, rgba(217, 180, 89, 0.05) 0%, transparent 40%);
+    opacity: 0;
+    transition: all 0.6s ease;
+    pointer-events: none;
+    animation: marbleMove 10s ease-in-out infinite;
+}
+
+@keyframes marbleMove {
+    0%, 100% {
+        transform: translate(0, 0) rotate(0deg);
+    }
+    33% {
+        transform: translate(30px, -20px) rotate(5deg);
+    }
+    66% {
+        transform: translate(-20px, 30px) rotate(-5deg);
+    }
+}
+
+.financing-card:hover::before {
+    opacity: 1;
+}
+
+/* Financing Icon Bounce */
+.financing-icon {
+    display: inline-block;
+    animation: iconBounceLoop 2s ease-in-out infinite;
+}
+
+@keyframes iconBounceLoop {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+/* ===== GALLERY GOLD FRAME EFFECT ===== */
+.gallery-item::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    border: 4px solid var(--primary);
+    border-radius: 10px;
+    opacity: 0;
+    transform: scale(0.92);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 2;
+    box-shadow: 0 0 30px rgba(217, 180, 89, 0.6);
+}
+
+.gallery-item:hover::before {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Gallery Corner Accents */
+.gallery-item::after {
+    content: '';
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.gallery-item:hover::after {
+    opacity: 1;
+}
+
+/* ===== CONTACT SECTION ANIMATED LINES ===== */
+.contact::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background-image:
+        repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 80px,
+            rgba(217, 180, 89, 0.04) 80px,
+            rgba(217, 180, 89, 0.04) 82px
+        );
+    animation: diagonalMove 25s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes diagonalMove {
+    from {
+        transform: translate(0, 0);
+    }
+    to {
+        transform: translate(120px, 120px);
+    }
+}
+
+/* Premium Corner Accents on Form */
+.contact-form-wrap::before,
+.contact-form-wrap::after {
+    content: '';
+    position: absolute;
+    width: 70px;
+    height: 70px;
+    border: 4px solid var(--primary);
+    transition: all 0.3s ease;
+}
+
+.contact-form-wrap::before {
+    top: -2px;
+    left: -2px;
+    border-right: none;
+    border-bottom: none;
+    border-top-left-radius: 12px;
+}
+
+.contact-form-wrap::after {
+    bottom: -2px;
+    right: -2px;
+    border-left: none;
+    border-top: none;
+    border-bottom-right-radius: 12px;
+}
+
+.contact-form-wrap:hover::before {
+    width: 90px;
+    height: 90px;
+}
+
+.contact-form-wrap:hover::after {
+    width: 90px;
+    height: 90px;
+}
+
+/* Input Luxury Glow */
+.form-input:focus {
+    box-shadow:
+        0 0 0 4px rgba(217, 180, 89, 0.1),
+        0 8px 20px rgba(217, 180, 89, 0.2);
+    transform: translateY(-2px);
+}
+
+/* ===== STAT NUMBERS LUXURY UNDERLINE ===== */
+.stat-number {
+    position: relative;
+    display: inline-block;
+}
+
+.stat-number::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary) 0%, transparent 100%);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-left.active .stat-number::after,
+.reveal-right.active .stat-number::after {
+    transform: scaleX(1);
+}
+
+/* Counter Animation for Stats */
+@keyframes countUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.reveal-left.active .stat-number,
+.reveal-right.active .stat-number {
+    animation: countUp 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* ===== SECTION TITLE GRADIENT TEXT ===== */
+.section-title .text-accent {
+    background: linear-gradient(135deg, var(--primary) 0%, #c19d42 50%, var(--primary) 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 3s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+/* ===== BUTTON HOVER EFFECTS ===== */
+.btn-primary {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease, height 0.6s ease;
+}
+
+.btn-primary:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+.btn-primary:active {
+    transform: translateY(-1px) scale(0.98);
+}
+
+/* ===== TESTIMONIAL QUOTE MARKS ===== */
+.testimonial-text::before {
+    content: '"';
+    position: absolute;
+    top: -20px;
+    left: -10px;
+    font-size: 80px;
+    font-family: 'Playfair Display', serif;
+    color: rgba(217, 180, 89, 0.2);
+    line-height: 1;
+}
+
+.testimonial-slide {
+    position: relative;
+}
+
+/* ===== WHATSAPP BUTTON GLOW ===== */
+.whatsapp-float {
+    box-shadow:
+        0 8px 24px rgba(37, 211, 102, 0.4),
+        0 0 0 0 rgba(37, 211, 102, 0.7);
+    animation: whatsappPulse 2s ease-in-out infinite;
+}
+
+@keyframes whatsappPulse {
+    0%, 100% {
+        box-shadow:
+            0 8px 24px rgba(37, 211, 102, 0.4),
+            0 0 0 0 rgba(37, 211, 102, 0.7);
+    }
+    50% {
+        box-shadow:
+            0 8px 32px rgba(37, 211, 102, 0.6),
+            0 0 0 15px rgba(37, 211, 102, 0);
+    }
+}
+
+/* ===== FOOTER BACKGROUND TEXTURE ===== */
+.footer {
+    position: relative;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 50px,
+            rgba(255, 255, 255, 0.02) 50px,
+            rgba(255, 255, 255, 0.02) 51px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 50px,
+            rgba(255, 255, 255, 0.02) 50px,
+            rgba(255, 255, 255, 0.02) 51px
+        );
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+/* ===== SCROLL PROGRESS BAR ===== */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary) 0%, #c19d42 50%, var(--primary) 100%);
+    z-index: 9999;
+    transition: width 0.1s ease;
+}
+
+/* ===== LOADING ANIMATION ===== */
+.page-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99999;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.page-loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader-content {
+    text-align: center;
+}
+
+.loader-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 4px;
+    margin-bottom: 24px;
+    animation: logoFade 1.5s ease-in-out infinite;
+}
+
+@keyframes logoFade {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.4;
+    }
+}
+
+.loader-bar {
+    width: 200px;
+    height: 4px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.loader-bar-inner {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary) 0%, #c19d42 50%, var(--primary) 100%);
+    border-radius: 2px;
+    animation: loaderProgress 2s ease-in-out infinite;
+}
+
+@keyframes loaderProgress {
+    0% {
+        width: 0%;
+        transform: translateX(0);
+    }
+    50% {
+        width: 100%;
+        transform: translateX(0);
+    }
+    100% {
+        width: 100%;
+        transform: translateX(100%);
+    }
+}
+
+/* ===== PARALLAX EFFECT HELPER ===== */
+.parallax-element {
+    transition: transform 0.3s ease-out;
+}
+
+/* ===== RESPONSIVE ADJUSTMENTS ===== */
+@media (max-width: 768px) {
+    .about::before {
+        width: 300px;
+        height: 300px;
+    }
+
+    .testimonial-text::before {
+        font-size: 60px;
+        top: -15px;
+    }
+
+    .contact-form-wrap::before,
+    .contact-form-wrap::after {
+        width: 50px;
+        height: 50px;
+    }
+
+    @keyframes diagonalMove {
+        from {
+            transform: translate(0, 0);
+        }
+        to {
+            transform: translate(60px, 60px);
+        }
+    }
+}
